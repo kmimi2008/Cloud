@@ -1,0 +1,101 @@
+body{
+    background-color: rgb(255, 250, 246);
+    text-align: justify;
+    font-family: serif;
+}
+
+h1, h3{
+    text-align: center;
+    color: rgb(35, 56, 112);
+}
+
+.header h1{
+    font-size: 3em;
+}
+
+.aside1 h2, .aside2 h2{
+    text-align: center;
+}
+
+.aside1 li, .aside2 li {
+  margin-bottom: 15px;
+}
+
+ul {
+  display: grid;
+  row-gap: 10px;   
+  column-gap: 20px; 
+}
+
+.grid-container{
+    display: grid;
+    width: 1500px;
+    margin: auto;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+        "header header header header header"
+        "aside1 main main main aside2"
+        "footer footer footer footer footer";
+    row-gap: 5px;
+    column-gap: 7px;
+}
+
+.header{
+    background-color: rgb(209, 231, 255);
+    grid-area: header;
+}
+
+.aside1{
+    background-color:  rgb(199, 215, 247);
+    grid-area: aside1;
+    color: rgb(20, 35, 77);
+}
+
+.main{
+    background-color:  rgb(231, 239, 255);
+    grid-area: main;
+    color: rgb(52, 69, 117);
+}
+
+.aside2{
+    background-color:  rgb(199, 215, 247);
+    grid-area: aside2;
+    color: rgb(20, 35, 77);
+}
+
+.footer{
+    background-color: rgb(157, 186, 212);
+    grid-area: footer;
+}
+
+.felhocske{
+     position: relative;
+    animation: felhocske 6s ease-in-out infinite alternate;
+}
+
+div{
+    border-radius: 5px;
+}
+
+
+@keyframes felhocske{
+    0% {left: 0px}
+    100% {left: 1210px}
+}
+
+@media screen and (max-width: 800px){
+    .grid-container{
+    display: grid;
+    width: 800px;
+    margin: auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+        "header"
+        "aside1"
+        "main"
+        "aside2"
+        "footer";
+    }
+}
